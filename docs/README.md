@@ -8,7 +8,8 @@ contratos verificables contra la versión real de OpenCode.
 punta en loopback y arrancable con `odw serve` + `node.json`: delegación A→B, scheduler con Job
 Objects, resultado con `changed_paths`/commit/diff y aprobaciones por named pipe/CLI. H3 cerrado
 (`odw-agent`, `odw-svc`, ACLs, WFP + proxy, perfiles por tarea, reparse). **438/438 pruebas**.
-Quedan la prueba real en dos PCs/Tailscale, artefactos descargables, Telegram real y H4.
+H1 verificado en dos PCs por Tailscale (incluye reinicio a mitad e `INTERRUPTED`), con `diff.patch`
+y `summary.md` descargables por el endpoint de pares y MCP. Quedan Telegram real, H4 y H0-6.
 Ver `IMPLEMENTATION.md` y `HANDOFF.md`.
 
 ---

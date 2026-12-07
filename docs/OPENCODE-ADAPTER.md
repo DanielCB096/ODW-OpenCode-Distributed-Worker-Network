@@ -7,7 +7,8 @@
 > (arranque loopback, `RunAs` como `odw-agent` y runtime por tarea) y `OpenCodeExecutor` (sesión,
 > prompt, eventos, permisos). **23 pruebas**, incluida una **integración real** contra v2.3.2
 > (opt-in).
-> Pendiente: mensajes/cancelación remota (H4) y artefactos descargables.
+> Pendiente: mensajes/cancelación remota (H4). Los artefactos descargables (`diff.patch` y
+> `summary.md`) ya están implementados.
 
 ---
 
