@@ -24,7 +24,7 @@ El resultado incluye resumen, `changed_paths`, commit y diff.
 - **Perfiles de modelo verificados (2026-11-26):** tarea `01M8CGJSEFCR29SPN1SSJ4M7C7` con
   `model_profile="free"` → `DONE`/`MODELPROFILE-FREE`; resultado `model_profile=free`,
   `model_provider=opencode`, `model_id=deepseek-v4.1-flash-free`, `cost_usd=0`.
-  `PC-CASA` actualizado a `87855c7`; `paid-deepseek` sigue deshabilitado.
+  `PC-CASA` actualizado a `9c36720`; `paid-deepseek` sigue deshabilitado.
 - **Doctor y cobertura (2026-11-26):** `odw doctor` 10/10 PASS en PC-OFICINA
   (`tools/doctor-node.ps1 -AllowLoopback`) y en PC-CASA (`tools/doctor-node.ps1`, 0
   advertencias); `Odw.Core` 97,8 % líneas / 95 % ramas (1013/1036) con `coverlet.runsettings`

@@ -251,7 +251,7 @@ commit actual en `main`
   `HOLA DESDE PC-CASA`; origen persistente en `127.0.0.1:7422`.
 - Perfiles de modelo (2026-11-26): tarea `01M8CGJSEFCR29SPN1SSJ4M7C7`, `DONE`,
   `MODELPROFILE-FREE`, `model_profile=free`, `model_provider=opencode`,
-  `model_id=deepseek-v4.1-flash-free`, `cost_usd=0`; `PC-CASA` en `87855c7`.
+  `model_id=deepseek-v4.1-flash-free`, `cost_usd=0`; `PC-CASA` en `9c36720`.
 - Revisión 2026-11-26: 9 scripts de `tools/` parsean, build 0 warnings, 438/438 pruebas y grafo
   regenerado.
 - `odw doctor`: 10/10 PASS en PC-OFICINA (`tools/doctor-node.ps1 -AllowLoopback`) y en PC-CASA

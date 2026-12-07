@@ -236,7 +236,7 @@ Límites que siguen abiertos y se declaran:
   requieren gateway o credencial del servicio.
   Verificado en dos PCs el 2026-11-26: tarea `01M8CGJSEFCR29SPN1SSJ4M7C7` con
   `model_profile=free` → `DONE`, `MODELPROFILE-FREE`, `model_provider=opencode`,
-  `model_id=deepseek-v4.1-flash-free`, `cost_usd=0`; `PC-CASA` en `87855c7`.
+  `model_id=deepseek-v4.1-flash-free`, `cost_usd=0`; `PC-CASA` en `9c36720`.
 - `tools/doctor-node.ps1` ejecuta `odw doctor` desde `node.json` (resuelve el token sin
   imprimirlo). En PC-OFICINA 10/10 PASS con `-AllowLoopback`; en PC-CASA 10/10 PASS
   (0 advertencias).
